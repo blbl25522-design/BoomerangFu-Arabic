@@ -24,7 +24,7 @@ Unofficial BepInEx 5 mod that adds Arabic as a full game language.
 ## التثبيت
 
 1. يجب أن يكون **BepInEx 5** مثبتاً في مجلد اللعبة.
-   - إذا كان عندك مود [Players8 / HideSeekPlus](../../../BoomerangFu-Mods) فهو موجود معه.
+   - إذا كان عندك مود [Players8 / HideSeekPlus](https://github.com/blbl25522-design/BoomerangFu-Mods) فهو موجود معه.
    - أو حمّله من [BepInEx releases](https://github.com/BepInEx/BepInEx/releases) (نسخة 5.4، x64) وفك ضغطه في مجلد اللعبة.
 2. حمّل `ArabicBF_v1.0.0.zip` من صفحة **[Releases](../../releases)** وفك ضغطه في مجلد اللعبة.
    للوصول للمجلد: ستيم ← كليك يمين على اللعبة ← Manage ← Browse local files.
